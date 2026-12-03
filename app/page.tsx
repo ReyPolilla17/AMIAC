@@ -79,7 +79,7 @@ export default function Home() {
                   <CenterUnderline>¿Quiénes Somos?</CenterUnderline>
                 </Link>
                 <Link className="" href="#">
-                  <CenterUnderline>Concejo</CenterUnderline>
+                  <CenterUnderline>Consejo</CenterUnderline>
                 </Link>
                 <Link className="" href="#">
                   <CenterUnderline>Académicos Miembros</CenterUnderline>
@@ -179,7 +179,7 @@ export default function Home() {
                     <CenterUnderline>¿Quiénes Somos?</CenterUnderline>
                   </Link>
                   <Link className="" href="#">
-                    <CenterUnderline>Concejo</CenterUnderline>
+                    <CenterUnderline>Consejo</CenterUnderline>
                   </Link>
                 </div>
                 <div className="flex flex-col">
