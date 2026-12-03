@@ -167,7 +167,7 @@ export default function Home() {
         })}
 
         <div className="w-full h-70 relative overflow-hidden bg-[#878787]">
-          <div className="flex justify-between absolute px-16 py-8">
+          <div className="flex justify-between absolute px-16 py-8 w-[100%]">
             <div className="first-column">
               <h1 className="font-bold text-3xl pb-8">ACADEMIA MEXICANA DE INFORMÁTICA, A.C.</h1>
               <div className="flex gap-[7em]">
